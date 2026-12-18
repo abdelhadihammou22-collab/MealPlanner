@@ -1,0 +1,14 @@
+fr\univrouen\mealplanner\model\Recipe.class
+fr\univrouen\mealplanner\resource\MenuResource.class
+fr\univrouen\mealplanner\resource\RecipeResource.class
+fr\univrouen\mealplanner\model\MealSlot.class
+fr\univrouen\mealplanner\model\TagCount.class
+fr\univrouen\mealplanner\repository\MenuRepository.class
+fr\univrouen\mealplanner\client\RecipeImporter.class
+fr\univrouen\mealplanner\RestApplication.class
+fr\univrouen\mealplanner\repository\RecipeRepository.class
+fr\univrouen\mealplanner\model\ApiError.class
+fr\univrouen\mealplanner\resource\TagResource.class
+fr\univrouen\mealplanner\model\Ingredient.class
+fr\univrouen\mealplanner\client\RecipeClient.class
+fr\univrouen\mealplanner\model\WeeklyMenu.class

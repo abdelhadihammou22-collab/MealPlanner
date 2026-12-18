@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>MealPlanner - Recipe</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-md navbar-custom px-3">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">MealPlanner</a>
+        <div class="navbar-nav ms-auto gap-2">
+            <a class="nav-link active" href="index.html">Recipes</a>
+            <a class="nav-link" href="menu.html">Weekly menu</a>
+            <a class="nav-link" href="form.html">New recipe</a>
+        </div>
+    </div>
+</nav>
+
+<main class="container py-4">
+    <div class="small mb-2">
+        <a href="index.html" class="recipe-link">Recipes</a> / <span id="crumbTitle">...</span>
+    </div>
+
+    <div id="errorBox" class="alert alert-danger alert-dismissible d-none" role="alert">
+        <span id="errorText"></span>
+        <button type="button" class="btn-close" onclick="this.parentElement.classList.add('d-none')"></button>
+    </div>
+
+    <div id="recipeContent" class="d-none">
+        <div class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-3">
+            <div>
+                <h1 id="rTitle" class="h2 fw-bold mb-2"></h1>
+                <div class="d-flex align-items-center flex-wrap gap-2 mb-2">
+                    <span id="rTags"></span>
+                    <span id="rStars" class="small text-muted ms-2"></span>
+                    <button id="rFav" class="fav-btn"></button>
+                </div>
+                <p class="text-muted mb-0">
+                    Duration: <span id="rDuration"></span> min - <span id="rDesc"></span>
+                </p>
+            </div>
+            <div class="d-flex gap-2">
+                <button id="exportXmlBtn" class="btn btn-outline-secondary btn-sm">Export XML</button>
+                <a id="editLink" class="btn btn-outline-dark btn-sm">Edit</a>
+                <button id="deleteBtn" class="btn btn-danger btn-sm">Delete</button>
+            </div>
+        </div>
+
+        <div class="row g-4 mt-2">
+            <div class="col-md-5">
+                <div class="recipe-card overflow-hidden">
+                    <div class="p-3 border-bottom d-flex justify-content-between align-items-center bg-light">
+                        <strong>Ingredients</strong>
+                        <div class="input-group input-group-sm" style="width: 145px;">
+                            <button class="btn btn-outline-secondary" id="minusBtn">-</button>
+                            <span class="input-group-text flex-grow-1 justify-content-center bg-white" id="servingsDisplay">4 serv.</span>
+                            <button class="btn btn-outline-secondary" id="plusBtn">+</button>
+                        </div>
+                    </div>
+                    <ul id="ingredientsList" class="list-group list-group-flush"></ul>
+                </div>
+            </div>
+            <div class="col-md-7">
+                <div class="recipe-card overflow-hidden">
+                    <div class="p-3 border-bottom bg-light">
+                        <strong>Steps</strong>
+                    </div>
+                    <div class="p-3">
+                        <ol id="stepsList" class="mb-0 ps-3"></ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="text-center py-3 mt-4">
+    MealPlanner - M2SD Universite de Rouen
+</footer>
+
+<script src="js/recipe.js"></script>
+</body>
+</html>
