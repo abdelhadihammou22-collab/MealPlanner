@@ -1,0 +1,153 @@
+:root {
+    --bg-page: #faf8f5;
+    --primary: #1f4e5f;
+    --primary-hover: #163a47;
+    --accent: #e06d53;
+    --tag-bg: #e6f0f2;
+    --tag-text: #1f4e5f;
+    --border-soft: #e2e6e8;
+    --text-main: #22292d;
+    --text-muted: #5c6b73;
+}
+
+body {
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    font-family: "Segoe UI", system-ui, Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar-custom {
+    background-color: var(--primary);
+    box-shadow: 0 2px 6px rgba(31, 78, 95, 0.15);
+}
+
+.navbar-custom .navbar-brand {
+    color: #ffffff;
+    letter-spacing: 0.4px;
+}
+
+.navbar-custom .nav-link {
+    color: #d9e8ec;
+    font-weight: 500;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+    color: #ffd3c4;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+main {
+    flex: 1;
+}
+
+.recipe-card {
+    background: #ffffff;
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(31, 78, 95, 0.04);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.recipe-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(31, 78, 95, 0.09);
+}
+
+.recipe-link {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.recipe-link:hover {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+.tag-badge {
+    background-color: var(--tag-bg);
+    color: var(--tag-text);
+    border: 1px solid #cce0e5;
+    border-radius: 20px;
+    padding: 2px 9px;
+    font-size: 0.78rem;
+    font-weight: 500;
+}
+
+.star-btn, .fav-btn {
+    background: none;
+    border: none;
+    padding: 0 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.star-btn {
+    color: #b8c2c7;
+    border-radius: 4px;
+}
+
+.star-btn.filled {
+    background-color: #fef1ec;
+    color: var(--accent);
+    font-weight: 700;
+}
+
+.fav-btn {
+    color: var(--text-muted);
+    border: 1px solid var(--border-soft);
+    border-radius: 6px;
+    padding: 2px 10px;
+    transition: all 0.15s ease;
+}
+
+.fav-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.fav-btn.active {
+    background-color: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent);
+    font-weight: 600;
+}
+
+.btn-sage {
+    background-color: var(--primary);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.btn-sage:hover {
+    background-color: var(--primary-hover);
+    color: #ffffff;
+}
+
+.menu-table th {
+    background-color: var(--tag-bg);
+    color: var(--primary);
+    text-align: center;
+    vertical-align: middle;
+    font-weight: 600;
+}
+
+.menu-cell {
+    background-color: #ffffff;
+    min-width: 140px;
+    vertical-align: top;
+}
+
+footer {
+    background-color: #ffffff;
+    border-top: 1px solid var(--border-soft);
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
